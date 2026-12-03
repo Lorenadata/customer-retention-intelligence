@@ -16,7 +16,7 @@ Three model families were developed and compared under the same stratified train
 | Random Forest | 0.798 | 0.688 | 0.436 | 0.534 | 0.843 | 0.652 |
 | **XGBoost** | **0.799** | 0.653 | 0.519 | 0.578 | **0.848** | **0.668** |
 
-**XGBoost was selected as the champion model** because it achieved the strongest threshold-independent performance on the held-out test set.
+**XGBoost is the champion model.** It achieved the highest cross-validated ROC-AUC on the training data (0.851, versus 0.845 for both Lasso and Random Forest). The margin is small, but the held-out test set confirms XGBoost as the strongest model on both ROC-AUC and PR-AUC.
 
 The default classification threshold of 0.50 was not retained automatically. Using out-of-fold predictions on the training data, an operational threshold of **0.34** was selected by maximizing F1-score.
 
